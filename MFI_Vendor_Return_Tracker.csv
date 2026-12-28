@@ -1,0 +1,11 @@
+Case_ID,Type,Vendor_Name,Shipment_ID,FC_Name,Reported_Date,Assigned_To,Status,Root_Cause,Resolution_Time_Hours,First_Contact_Resolved
+MFI-201,MFI,Vendor-A,SHP-4501,FC-HYD-01,2025-11-05,Team Member 1,Resolved,Wrong dock assignment,5.5,Yes
+MFI-202,MFI,Vendor-B,SHP-4502,FC-HYD-02,2025-11-05,Team Member 2,Resolved,Missing paperwork,7.0,Yes
+VR-301,Vendor Return,Vendor-C,SHP-4503,FC-BLR-01,2025-11-06,Team Member 1,Resolved,Quality issue,6.0,Yes
+MFI-203,MFI,Vendor-D,SHP-4504,FC-HYD-01,2025-11-06,Team Member 3,Resolved,Carrier delay,9.5,No
+VR-302,Vendor Return,Vendor-A,SHP-4505,FC-HYD-02,2025-11-07,Team Member 2,Resolved,Incorrect quantity,4.5,Yes
+MFI-204,MFI,Vendor-E,SHP-4506,FC-BLR-01,2025-11-07,Team Member 1,Resolved,System entry error,5.0,Yes
+VR-303,Vendor Return,Vendor-B,SHP-4507,FC-HYD-01,2025-11-08,Team Member 3,In Progress,Damaged goods,,No
+MFI-205,MFI,Vendor-C,SHP-4508,FC-HYD-02,2025-11-08,Team Member 2,Resolved,Label mismatch,6.5,Yes
+VR-304,Vendor Return,Vendor-D,SHP-4509,FC-BLR-01,2025-11-09,Team Member 1,Resolved,Wrong SKU,5.5,Yes
+MFI-206,MFI,Vendor-E,SHP-4510,FC-HYD-01,2025-11-09,Team Member 3,Resolved,Dock conflict,8.0,Yes

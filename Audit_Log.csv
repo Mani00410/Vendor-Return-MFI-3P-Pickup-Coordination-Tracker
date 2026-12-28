@@ -1,0 +1,9 @@
+Timestamp,Case_ID,Action_Type,Performed_By,Details,Stakeholders_Notified
+2025-11-05 10:15,MFI-201,Appointment Modification,Team Member 1,Changed dock from A to B,"Vendor-A, FC-HYD-01"
+2025-11-05 11:40,MFI-202,Sidelining,Team Member 2,Sidelined due to missing paperwork,"Vendor-B, Carrier"
+2025-11-05 14:20,MFI-202,Rescue,Team Member 2,Documents received - appointment rescued,"Vendor-B, FC-HYD-02"
+2025-11-06 09:30,VR-301,Appointment Modification,Team Member 1,Changed return slot,"Vendor-C, FC-BLR-01"
+2025-11-06 15:10,MFI-203,Sidelining,Team Member 3,Carrier delay - sidelined,"Vendor-D, Carrier-Z"
+2025-11-07 11:00,VR-302,Rescue,Team Member 2,Quantity issue resolved,"Vendor-A, FC-HYD-02"
+2025-11-08 13:45,3P-404,Appointment Modification,Team Member 1,Authorization obtained - new slot given,"Vendor-D, 3P-Carrier-3"
+2025-11-09 10:20,MFI-206,Rescue,Team Member 3,Dock conflict resolved by reallocation,"Vendor-E, FC-HYD-01"

@@ -1,0 +1,9 @@
+Pickup_ID,Vendor_Name,3P_Carrier,FC_Name,Scheduled_Time,Actual_Pickup_Time,Status,Issues_Faced,Action_Taken,Resolution_Hours
+3P-401,Vendor-A,3P-Carrier-1,FC-HYD-01,10:00,10:25,Completed,None,Normal pickup,0.4
+3P-402,Vendor-B,3P-Carrier-2,FC-HYD-02,11:30,14:10,Delayed,Carrier late arrival,Rescheduled + Notified vendor,2.7
+3P-403,Vendor-C,3P-Carrier-1,FC-BLR-01,09:00,09:15,Completed,None,Normal pickup,0.3
+3P-404,Vendor-D,3P-Carrier-3,FC-HYD-01,13:00,16:45,Delayed,Missing authorization,Obtained approval + Rescued,3.8
+3P-405,Vendor-E,3P-Carrier-2,FC-HYD-02,15:00,15:20,Completed,None,Normal pickup,0.3
+3P-406,Vendor-A,3P-Carrier-1,FC-BLR-01,08:30,12:00,Delayed,Dock unavailable,Reallocated dock,3.5
+3P-407,Vendor-B,3P-Carrier-3,FC-HYD-01,14:00,14:30,Completed,None,Normal pickup,0.5
+3P-408,Vendor-C,3P-Carrier-2,FC-HYD-02,16:00,18:20,Delayed,Documentation issue,Resolved docs + Completed,2.3
